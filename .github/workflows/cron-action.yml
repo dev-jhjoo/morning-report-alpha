@@ -2,11 +2,11 @@ name: Morning Report Alpha Cron
 
 on:
   # 1. 스케줄링 (Cron) — 국가별 장 시작 1시간 전 발송
-  schedule:
+  # schedule:
     # 🇰🇷 한국장 09:00 KST의 1시간 전 = 08:00 KST = 23:00 UTC (평일). 요일은 UTC 기준 일~목(0-4).
-    - cron: "0 23 * * 0-4"
+    # - cron: "0 23 * * 0-4"
     # 🇺🇸 미국장 09:30 ET 개장 전이면 충분 → 13:00 UTC 고정(서머타임 09:00 ET / 표준시 08:00 ET, 둘 다 개장 전). 평일 월~금.
-    - cron: "0 13 * * 1-5"
+    # - cron: "0 13 * * 1-5"
 
   # 2. 수동 실행 (GitHub Actions 탭에서 수동으로 트리거 가능)
   workflow_dispatch:
